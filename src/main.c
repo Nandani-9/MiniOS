@@ -4,6 +4,7 @@
 #include <unistd.h>
 #include <sys/types.h>
 #include <sys/wait.h>
+#include <sys/stat.h>
 #include <signal.h>
 #include "fs/fs.h"
 #include "shell/shell.h"
@@ -62,7 +63,7 @@ static void launch_ubuntu_terminal() {
             "echo 'Welcome to Ubuntu 22.04 LTS'; "
             "uname -a; "
             "ls; "
-            "/home/naveen_singh_rawat/Project/MiniOS/shell; "
+            "./shell; "
             "echo 'MiniOS shell exited.'; "
             "exec bash";
 
@@ -90,8 +91,10 @@ int main() {
     show_popup("MiniOS", "Welcome to MiniOS Shell!");
     launch_ubuntu_terminal();  // ✅ Launch your shell inside Ubuntu terminal
     
-    if (chdir("/home/naveen_singh_rawat/Project/MiniOS") != 0) {
-        perror("chdir failed");
+    // MiniOS keeps its files in ./disk so they don't mix with the source code
+    mkdir("disk", 0755);
+    if (chdir("disk") != 0) {
+        perror("chdir disk failed");
         return 1;
     }
 

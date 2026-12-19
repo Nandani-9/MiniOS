@@ -1,0 +1,11 @@
+# build output (root folder only, so src/shell/ is NOT ignored)
+/build/
+*.o
+*.bin
+*.img
+/MiniOS
+/shell
+
+# files created while using MiniOS (keep the welcome file)
+/disk/*
+!/disk/welcome.txt

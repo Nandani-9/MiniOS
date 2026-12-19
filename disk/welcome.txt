@@ -1,0 +1,2 @@
+This folder is MiniOS's virtual disk.
+Files you create inside the MiniOS shell are saved here.

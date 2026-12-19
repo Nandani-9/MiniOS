@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="200" viewBox="0 0 1000 200" role="img" aria-label="MiniOS: A tiny operating system written in C">
+<style>
+  .t { font: 700 40px 'Segoe UI',Ubuntu,'Helvetica Neue',Helvetica,Arial,sans-serif; fill: #ffffff; text-anchor: middle; }
+  .s { font: 600 17px 'Segoe UI',Ubuntu,'Helvetica Neue',Helvetica,Arial,sans-serif; fill: #ffffff; text-anchor: middle; opacity: .92; }
+  .fade { opacity: 0; animation: fade 1.2s ease-out .1s forwards; }
+  .fade2 { opacity: 0; animation: fade 1.2s ease-out .45s forwards; }
+  @keyframes fade { to { opacity: 1; } }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } .fade, .fade2 { opacity: 1; } }
+</style>
+<path d="M0 120 C 180 170, 360 100, 560 136 S 860 160, 1000 116 V 0 H 0 Z" fill="#4c1d95"/>
+<path d="M0 136 C 220 182, 420 124, 640 150 S 900 174, 1000 144 V 0 H 0 Z" fill="#5b21b6"/>
+<g class="fade"><text x="500.0" y="71" class="t">MiniOS</text></g>
+<g class="fade2"><text x="500.0" y="108" class="s">A tiny operating system written in C</text></g>
+</svg>
